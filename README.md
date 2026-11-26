@@ -1,5 +1,13 @@
 # Delaunay-Watershed 2D
 
+> **This repository is no longer developed (November 2026).** dw2d, the Python package of Delaunay-Watershed 2D, now lives in the [delaunay-watershed](https://github.com/VirtualEmbryo/delaunay-watershed) repository beside dw3d, with its history, and is released from there from version 0.8.0 on. `delaunay-watershed-2d` 0.1.5 was the last release from this repository.
+>
+> **Install:** `pip install delaunay-watershed` installs dw2d and dw3d; `pip install delaunay-watershed-2d` still installs dw2d alone, now built from the delaunay-watershed repository. The imports are unchanged: `from dw2d import ...`.
+>
+> **Version 0.8.0 changes the meshes, and fixes errors of 0.1.5.** The reconstruction is the same on every machine, moves junctions onto the mask's own junctions, repairs pinch vertices, marks the vertices on the image border, and stores each edge the other way round (one orientation rule with dw3d's triangles). `compute_lengths` and `compute_curvatures` were wrong on most interfaces in 0.1.5 (lengths off by a median 7.4 %): recompute anything derived from them. `geometry_reconstruction_2d` and the other names of 0.1.5 still work through 0.8.x, with a deprecation warning, and are removed in 0.9. The full list is in the [CHANGELOG](https://github.com/VirtualEmbryo/delaunay-watershed/blob/v0.8.0/CHANGELOG.md); how to move a 0.1.5 script to 0.8.0, and how to get 0.1.5's meshes back, is in the documentation, [Migrating from dw2d 0.1.5](https://virtualembryo.github.io/delaunay-watershed/two_dimensional/migration-from-0.1.5/).
+>
+> **Licence:** from version 0.8.0, dw2d is licensed under the GNU General Public License, version 3 or (at your option) any later version (GPL-3.0-or-later), with the agreement of its authors. Version 0.1.5 and earlier keep the licence they were published under.
+
 [![CC BY-NC-SA 4.0][cc-by-nc-sa-shield]][cc-by-nc-sa]
 
 <img src="Figures_readme/Figure_logo_white_arrow.png" alt="drawing" width="300"/>
